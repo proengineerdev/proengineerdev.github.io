@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Oiko bütçe uygulamasının gizlilik politikası.">
+<title>Oiko Gizlilik Politikası — ProEngLab</title>
+<style>
+:root{--ink:#111622;--paper:#f1efe9;--line:#c8c4bc;--muted:#5d625f;--signal:#cb5a32;--serif:Iowan Old Style,Palatino Linotype,Book Antiqua,Palatino,Georgia,serif;--sans:Inter,Avenir Next,Avenir,Helvetica Neue,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans)}a{color:inherit;text-underline-offset:.18em;overflow-wrap:anywhere}a:focus-visible{outline:3px solid var(--signal);outline-offset:4px}
+.shell{width:min(760px,calc(100% - 32px));margin:0 auto}header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 20px;min-height:76px;border-bottom:1px solid var(--line)}
+.wordmark{font-weight:760;font-size:1.18rem;letter-spacing:-.05em;text-decoration:none}.wordmark span{color:var(--signal)}nav{display:flex;gap:18px;font-size:.9rem;font-weight:700}
+h1{font:500 clamp(2.2rem,7vw,3.4rem)/1.05 var(--serif);letter-spacing:-.04em;margin:48px 0 24px}h2{font:500 1.6rem/1.2 var(--serif);margin:44px 0 12px}h3{font-size:1.05rem;margin:28px 0 6px}li{margin:6px 0}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}footer{margin-top:64px;padding:20px 0 32px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header class="shell"><a class="wordmark" href="/">ProEng<span>Lab</span></a><nav aria-label="Oiko"><a href="privacy.html">Gizlilik</a><a href="support.html">Destek</a></nav></header>
+<main class="shell">
+<h1>Oiko Gizlilik Politikası</h1>
+<p><strong>Yürürlük tarihi:</strong> 26 Aralık 2026<br><strong>Sorumlu:</strong> Omer Gurbuz (ProEngLab) · <strong>İletişim:</strong> <a href="mailto:hello@proenglab.com">hello@proenglab.com</a></p>
+<p>Bu politika Oiko'nun iOS ve Android uygulamaları için geçerlidir.</p>
+<h2>Kısaca</h2>
+<ul><li>Oiko hesap açmanı istemez. Kayıtların telefonundaki veritabanında durur.</li><li>Geliştiricinin kayıtlarını alan bir sunucusu yoktur. Uygulamada reklam, analitik veya takip aracı bulunmaz.</li><li>Kayıtların yalnızca şu durumlarda telefonundan çıkar: iCloud yedeğini açarsan, <strong>Aile &amp; Ortak</strong> alanını eşitlersen veya bir dosyayı kendin paylaşırsan.</li><li>Güncel kur, altın ve fon fiyatları için internete bağlanılır. Tutarların gönderilmez.</li></ul>
+<h2>Telefonunda saklananlar</h2>
+<ul><li><strong>Kayıtların:</strong> gelir, gider, abonelik, kart, varlık, borç, birikim hedefi, kategori ve limitler.</li><li><strong>Ekstre bilgileri:</strong> içe aktardığın ekstreden okunan banka adı, dönem, tutarlar, işlem satırları ve kartın son dört hanesi.</li><li><strong>Tercihlerin:</strong> tema, hatırlatıcı ve güvenlik ayarları.</li><li><strong>Gizli bilgiler:</strong> PIN'inin özeti (PIN'in kendisi değil), saklamayı seçtiysen PDF şifren, cihaz kimliği ve ortak alan anahtarları. Bunlar iOS Anahtar Zinciri'nde veya Android'in güvenli deposunda tutulur.</li></ul>
+<p>Oiko veritabanını ayrıca şifrelemez; koruma telefonunun kendi güvenliğine dayanır. Telefonunda ekran kilidi kullanmanı öneririz.</p>
+<h2>Dosyalar, pano ve izinler</h2>
+<ul><li><strong>PDF, CSV ve Excel:</strong> Yalnızca senin seçtiğin dosyalar okunur ve telefonunda çözümlenir. Seçilen dosyanın geçici bir kopyası uygulamanın önbelleğinde kalabilir; bunu işletim sistemi temizler.</li><li><strong>E-posta ve SMS metni:</strong> Oiko gelen kutuna veya mesajlarına bağlanmaz. Yalnızca panoya kopyaladığın metni, sen taramayı başlatınca veya bunun için kurduğun kestirmeyi çalıştırınca okur.</li><li><strong>Face ID, Touch ID ve parmak izi:</strong> Doğrulamayı işletim sistemi yapar. Oiko biyometrik verini görmez, yalnızca sonucu alır.</li><li><strong>Bildirimler:</strong> Hatırlatıcılar telefonunda oluşturulur. Kaydın adını ve tutarını içerir, bu yüzden kilit ekranında görünebilir. Bunu telefonunun bildirim ayarlarından gizleyebilirsin.</li></ul>
+<p>Oiko kamera, mikrofon, konum, rehber veya fotoğraf izni istemez.</p>
+<h2>Telefonundan çıkabilen veriler</h2>
+<h3>1. Fiyat sorguları</h3>
+<p>Uygulama açıldığında ve fiyatları yenilediğinde şu kaynaklara bağlanabilir:</p>
+<div class="table"><table><thead><tr><th scope="col">Kaynak</th><th scope="col">Amaç</th><th scope="col">Gönderilen bilgi</th></tr></thead><tbody><tr><td>TCMB, Frankfurter, open.er-api.com</td><td>Döviz kuru</td><td>Sana ait kayıt gönderilmez</td></tr><tr><td>gold-api.com, goldprice.org</td><td>Altın fiyatı</td><td>Sana ait kayıt gönderilmez</td></tr><tr><td>TEFAS</td><td>Fon fiyatı</td><td>Eklediğin fonun kodu</td></tr></tbody></table></div>
+<p>Tutarların, fon adetlerin ve adın gönderilmez. Her internet bağlantısında olduğu gibi bu hizmetler IP adresini ve bağlantının teknik bilgilerini görebilir. Kendi gizlilik kuralları geçerlidir.</p>
+<h3>2. iCloud cihaz yedeği (yalnızca iOS, başlangıçta kapalı)</h3>
+<p><strong>iCloud Yedekleme</strong> seçeneğini açarsan veritabanının tamamı, <strong>Kişisel</strong> alanın dahil, telefonunun iCloud yedeğine girebilir. Yedek senin Apple hesabındadır; geliştirici erişemez.</p>
+<h3>3. Aile &amp; Ortak alanı</h3>
+<p><strong>Kişisel</strong> alanındaki kayıtlar bu yolla eşitlenmez.</p>
+<ul><li><strong>iCloud ile (iOS):</strong> <strong>Aile &amp; Ortak</strong> alanını kullandığında, telefonunda iCloud açıksa bu alandaki kayıtlar <strong>kimseyi davet etmesen bile</strong> kendi iCloud hesabına eşitlenir. Birini davet edersen o kişi ortak alandaki kayıtları görebilir ve değiştirebilir. Veriler Apple'ın iCloud altyapısında tutulur; Oiko bu yolda ayrıca uçtan uca şifreleme eklemez.</li><li><strong>Kendi sunucunla:</strong> Ayarlar'daki <strong>Ortak Alan Senkronu (E2EE)</strong> bölümüne kendi seçtiğin bir sunucunun adresini girebilirsin. Kayıtların içeriği telefonundan çıkmadan şifrelenir. Sunucu içeriği okuyamaz, ama oda ve cihaz kimliğini, işlem kimliğini ve zamanını, IP adresini görebilir. Bu sunucuyu geliştirici işletmez.</li></ul>
+<p>Ortak alandaki kişiler gördükleri verinin kopyasını tutabilir. Paylaşım bitince telefonlarına daha önce gelen kayıtlar silinmez.</p>
+<h3>4. Senin paylaştığın dosyalar</h3>
+<p>JSON yedeği, CSV ve PDF raporu yalnızca sen paylaşınca seçtiğin uygulamaya gider. <strong>JSON yedeği şifreli değildir</strong> ve kayıtlarını okunur biçimde içerir; güvenli bir yerde sakla.</p>
+<h3>5. Destek yazışmaları</h3>
+<p>Bize e-posta gönderirsen adresini ve yazdıklarını yalnızca sana yanıt vermek için kullanırız. Talebin sonuçlanıp saklamak için bir neden kalmayınca yazışmaları sileriz; daha önce silinmesini de isteyebilirsin.</p>
+<h2>Saklama ve silme</h2>
+<ul><li>Kayıtların sen silene kadar telefonunda kalır.</li><li><strong>Ayarlar &gt; Tüm Kayıtları Temizle (Sıfırla)</strong> telefondaki kayıtlarını siler. <strong>iCloud'daki veya kendi sunucundaki kopyaları, paylaştığın dosyaları, PIN'i, PDF şifresini ve ortak alan anahtarlarını silmez.</strong> Ortak alan eşitlemesi sürüyorsa bu alandaki kayıtlar yeniden gelebilir.</li><li>Kayıtlı PDF şifresini Ayarlar'daki <strong>Kayıtlı PDF Şifresini Sil</strong> düğmesiyle, PIN'i PIN kilidini kapatarak silebilirsin.</li><li>Uygulamayı silmek telefondaki veritabanını da siler. iOS Anahtar Zinciri'ndeki gizli bilgiler kalabilir; PDF şifresini ve PIN'i uygulamayı silmeden önce kaldır.</li><li>iCloud'daki veriler Apple hesabından, kendi sunucundaki veriler o sunucudan yönetilir. Geliştirici bunlara erişemediği için senin adına silemez.</li></ul>
+<h2>Hakların</h2>
+<p>Kayıtlarını uygulamada görebilir, düzeltebilir, dışa aktarabilir ve silebilirsin. KVKK veya bulunduğun ülkenin veri koruma kuralları kapsamındaki soruların ve destek yazışmalarına ilişkin taleplerin için <a href="mailto:hello@proenglab.com">hello@proenglab.com</a> adresine yazabilirsin.</p>
+<h2>Çocuklar</h2>
+<p>Oiko çocuklara yönelik tasarlanmamıştır.</p>
+<h2>Değişiklikler</h2>
+<p>Politika değişirse yeni metin ve yürürlük tarihi bu sayfada yayımlanır.</p>
+</main>
+<footer class="shell">© 2026 Omer Gurbuz · ProEngLab</footer>
+</body>
+</html>
